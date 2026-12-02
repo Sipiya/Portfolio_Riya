@@ -102,6 +102,8 @@ section:nth-of-type(even){background:var(--section-alt)}
 h2{font-size:clamp(28px,3.8vw,38px);margin:12px 0 10px;letter-spacing:-.025em;font-weight:800}
 h2 em{font-style:normal;color:var(--e,var(--c1))}
 .sub{color:var(--muted);margin:0 0 40px;max-width:600px}
+.edu-period{display:block;color:var(--c1);font-size:13px;font-weight:800;margin-bottom:8px}
+.edu-score{display:inline-block;margin-top:12px;padding:4px 10px;border-radius:99px;background:color-mix(in srgb,var(--c1) 12%,transparent);color:var(--c1);font-size:13px;font-weight:700}
 .grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(290px,1fr))}
 .card{--a:var(--c1);background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:26px;position:relative;overflow:hidden;transition:.3s;display:flex;flex-direction:column}
 .card:before{content:"";position:absolute;left:0;top:0;right:0;height:5px;background:var(--a)}
@@ -175,7 +177,7 @@ footer span b{color:var(--c1)}
 <header class="nav"><div class="wrap">
 <a class="logo" href="#top"><b>RM</b><span>Riya <span class="grad">More</span></span></a>
 <button class="theme-toggle" id="theme-toggle" type="button" role="switch" aria-label="Night mode" aria-checked="false" title="Toggle night mode"><span>Night mode</span><span class="theme-switch" aria-hidden="true"><span class="theme-switch__thumb"></span></span></button>
-<nav><a href="#services">Services</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a class="cta-n" href="#contact">Contact</a></nav>
+<nav><a href="#services">Services</a><a href="#work">Work</a><a href="#skills">Skills</a><a href="#education">Education</a><a href="#experience">Experience</a><a class="cta-n" href="#contact">Contact</a></nav>
 </div></header>
 
 <main id="top">
@@ -186,13 +188,13 @@ footer span b{color:var(--c1)}
 <span class="status"><i></i>Open to freelance and internship opportunities</span>
 <h1>Hi, I’m <span class="grad">Riya More</span> <span class="wave">👋</span></h1>
 <p class="role">Software developer who builds <span class="typed" id="ty">websites</span></p>
-<p class="lead">B.Tech Computer Science (AI &amp; ML) student at RV University, Bengaluru. I build reliable web applications, cross-platform mobile apps and applied machine-learning systems for companies and startups.</p>
+<p class="lead">B.Tech CSE (Hons.) student at RV University, Bengaluru, specializing in AI &amp; ML (2027). I build end-to-end Python machine-learning pipelines, computer-vision systems, responsive web applications and cross-platform mobile apps.</p>
 <div class="btns">
 <a class="btn p" href="mailto:riyamore2120@gmail.com?subject=Project%20enquiry">Get in touch</a>
 <a class="btn s" href="#work">View projects</a>
 </div>
 <div class="stats">
-<div><b>4</b><span>Projects delivered</span></div>
+<div><b>6</b><span>Projects showcased</span></div>
 <div><b>2</b><span>Internships</span></div>
 <div><b>3</b><span>Hackathons &amp; CTFs</span></div>
 </div>
@@ -217,12 +219,16 @@ footer span b{color:var(--c1)}
 <div class="rv"><div class="eyebrow">Portfolio</div><h2>Selected <em>projects</em></h2>
 <p class="sub">A selection of products I have designed and built.</p></div>
 <div class="grid rv">
-<div class="card"><div class="ptype">Web platform</div><h3>Elegant Interact</h3><p>Analysis platform for auxetic materials covering Poisson’s ratio, elastic modulus and energy absorption, with real-time visualisations and PDF report export.</p>
-<div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Data Visualisation</span></div><a class="lk" href="https://github.com/Sipiya/elegant-interact" target="_blank" rel="noopener">View source →</a></div>
-<div class="card"><div class="ptype">Mobile app</div><h3>Medbanq</h3><p>Healthcare mobile app interface built screen by screen, with smooth navigation and a clean, accessible user flow.</p>
-<div class="chips"><span class="chip">React Native</span><span class="chip">UI/UX</span></div><a class="lk" href="https://github.com/Sipiya/Medbanq" target="_blank" rel="noopener">View source →</a></div>
+<div class="card"><div class="ptype">Web platform · Solo project</div><h3>Auxetic Material &amp; Structure Analyzer</h3><p>Elegant Interact analyzes auxetic materials through topology analysis, parameter optimization, image and impact analysis, and real-time visualization of Poisson’s ratio, elastic modulus and energy absorption. Includes PDF report generation.</p>
+<div class="chips"><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Data Visualisation</span><span class="chip">Feb – May 2026</span><span class="chip">Mentor: Harish K R</span></div><a class="lk" href="https://github.com/Sipiya/elegant-interact" target="_blank" rel="noopener">View source →</a></div>
+<div class="card"><div class="ptype">Mobile app · Solo project</div><h3>Medbanq</h3><p>Implemented a healthcare app's React Native screens from design requirements, then connected them for smooth navigation and a cohesive user flow.</p>
+<div class="chips"><span class="chip">React Native</span><span class="chip">UI/UX</span><span class="chip">Jun – Oct 2025</span></div><a class="lk" href="https://github.com/Sipiya/Medbanq" target="_blank" rel="noopener">View source →</a></div>
 <div class="card"><div class="ptype">Computer vision · Team of 3</div><h3>ServoSight</h3><p>Real-time object-tracking system that converts OpenCV detections into smooth servo motion using dual PID controllers.</p>
-<div class="chips"><span class="chip">OpenCV</span><span class="chip">PID Control</span><span class="chip">Raspberry Pi</span></div><a class="lk" href="https://github.com/AnisHerdev/ServoSight" target="_blank" rel="noopener">View source →</a></div>
+<div class="chips"><span class="chip">OpenCV</span><span class="chip">PID Control</span><span class="chip">Raspberry Pi</span><span class="chip">Embedded Systems</span></div><a class="lk" href="https://github.com/AnisHerdev/ServoSight" target="_blank" rel="noopener">View source →</a></div>
+<div class="card"><div class="ptype">Computer vision · Solo project</div><h3>Human Emotion Recognition</h3><p>Trained a CNN on FER-2013 for facial emotion recognition, reaching 72% validation accuracy. Added preprocessing, augmentation and hyperparameter tuning, then built a live webcam inference demo.</p>
+<div class="chips"><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">FER-2013</span><span class="chip">Streamlit</span></div><a class="lk" href="https://github.com/Sipiya/Emotion_recognition" target="_blank" rel="noopener">View source →</a></div>
+<div class="card"><div class="ptype">Continual learning · Team of 4</div><h3>Catastrophic Forgetting in Neural Networks</h3><p>Explored how neural networks lose previously learned knowledge as they learn new tasks. Implemented replay and regularization on CIFAR-100 and measured retention across sequential tasks.</p>
+<div class="chips"><span class="chip">Deep Learning</span><span class="chip">Continual Learning</span><span class="chip">CIFAR-100</span></div><a class="lk" href="https://github.com/Sipiya/catastrophic-forgetting" target="_blank" rel="noopener">View source →</a></div>
 <div class="card"><div class="ptype">Web app</div><h3>Break-Bell</h3><p>Productivity app with medical-shift Pomodoro modes, flashcards, streak tracking and a performance dashboard.</p>
 <div class="chips"><span class="chip">Frontend</span><span class="chip">State Management</span><span class="chip">Gamification</span></div><a class="lk" href="https://sipiya.github.io/break-bell/" target="_blank" rel="noopener">Live demo →</a></div>
 </div>
@@ -234,8 +240,18 @@ footer span b{color:var(--c1)}
 <div class="skills rv">
 <div class="sk"><h3>Languages</h3><div class="chips"><span class="chip">Python</span><span class="chip">Java</span><span class="chip">TypeScript</span></div></div>
 <div class="sk"><h3>Web &amp; Mobile</h3><div class="chips"><span class="chip">React</span><span class="chip">React Native</span><span class="chip">HTML / CSS</span><span class="chip">API Integration</span></div></div>
-<div class="sk"><h3>AI &amp; Data</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">Computer Vision</span><span class="chip">OpenCV</span><span class="chip">Prompt Engineering</span></div></div>
-<div class="sk"><h3>Systems &amp; XR</h3><div class="chips"><span class="chip">Unity 3D</span><span class="chip">AR / VR</span><span class="chip">Raspberry Pi</span><span class="chip">Jetson Nano</span></div></div>
+<div class="sk"><h3>AI &amp; Data</h3><div class="chips"><span class="chip">Machine Learning</span><span class="chip">Deep Learning</span><span class="chip">Computer Vision</span><span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">OpenCV</span><span class="chip">Prompt Engineering</span></div></div>
+<div class="sk"><h3>Systems &amp; XR</h3><div class="chips"><span class="chip">Embedded Systems</span><span class="chip">Unity 3D</span><span class="chip">AR / VR</span><span class="chip">Raspberry Pi</span><span class="chip">Jetson Nano</span><span class="chip">GIS</span></div></div>
+</div>
+</div></section>
+
+<section id="education"><div class="wrap">
+<div class="rv"><div class="eyebrow">Education</div><h2>Academic <em>background</em></h2>
+<p class="sub">Computer science studies with a focus on artificial intelligence and machine learning.</p></div>
+<div class="grid rv">
+<div class="card"><span class="edu-period">2023 – 2027</span><h3>RV University</h3><p>B.Tech. CSE (Honours), Artificial Intelligence &amp; Machine Learning</p><span class="edu-score">CGPA: 8.05 / 10</span></div>
+<div class="card"><span class="edu-period">2023</span><h3>Narayana E-Tech School</h3><p>Class XII · CBSE</p><span class="edu-score">73.20%</span></div>
+<div class="card"><span class="edu-period">2021</span><h3>Orchids The International School</h3><p>Class X · CBSE</p><span class="edu-score">90.20%</span></div>
 </div>
 </div></section>
 
@@ -243,10 +259,11 @@ footer span b{color:var(--c1)}
 <div class="rv"><div class="eyebrow">Experience</div><h2>Experience &amp; <em>achievements</em></h2>
 <p class="sub">Internships, competitions and certifications.</p></div>
 <div class="tl rv">
-<div class="item"><div class="box"><div class="top"><h3>Ground Control Station Design Intern · <span class="org">India Space Lab</span></h3><span class="meta">Jun – Jul 2026 · New Delhi</span></div><p>Designed and developed a Ground Control Station for a CanSat mission and delivered the final technical report. Trained in drones, CubeSat systems, GIS and remote sensing.</p></div></div>
-<div class="item"><div class="box"><div class="top"><h3>Mobile Application Developer Intern · <span class="org">Vraio Software Solutions</span></h3><span class="meta">Jun – Oct 2025</span></div><p>Implemented and integrated React Native screens from design specifications, working under a team lead.</p></div></div>
-<div class="item"><div class="box"><div class="top"><h3>Hackathons &amp; Competitions</h3><span class="meta">Ongoing</span></div><p>Hack-A-League 3.0 (Phishing Awareness Simulator); 3rd place, Capture the Flag at Christ University; 24-hour national hackathon at PES University (Self-Defence AR/VR training).</p></div></div>
-<div class="item"><div class="box"><div class="top"><h3>Certifications · <span class="org">NPTEL / SWAYAM</span></h3><span class="meta">Elite grade</span></div><p>Affective Computing (87%); Software Testing (76%, top 5% of 7,073 candidates).</p></div></div>
+<div class="item"><div class="box"><div class="top"><h3>Ground Control Station Design Intern · <span class="org">India Space Lab</span></h3><span class="meta">17 Jun – 31 Jul 2026 · New Delhi</span></div><p>Designed a Ground Control Station for a CanSat mission and delivered the technical report. Completed training in advanced drone technology, CanSat and CubeSat systems, remote sensing and GIS, rocketry science, and disaster management.</p></div></div>
+<div class="item"><div class="box"><div class="top"><h3>Mobile Application Developer Intern · <span class="org">Vraio Software Solutions</span></h3><span class="meta">20 Jun – 15 Oct 2025</span></div><p>Built React Native screens from design requirements in the Mobile Technology division, then integrated them for smooth navigation. Gained hands-on experience with API integration, mobile UI/UX, component structure and app workflows.</p></div></div>
+<div class="item"><div class="box"><div class="top"><h3>Hackathons &amp; Competitions</h3><span class="meta">Ongoing</span></div><p>Presented a Phishing Awareness Simulator at Hack-A-League 3.0; placed 3rd in the Christ University Capture the Flag competition; and took part in a 24-hour PES University national hackathon, building a self-defence AR/VR experience for Women’s Day.</p></div></div>
+<div class="item"><div class="box"><div class="top"><h3>Certifications · <span class="org">NPTEL / SWAYAM</span></h3><span class="meta">Elite grade</span></div><p>Affective Computing · IIIT Delhi (87%, Jan–Apr 2026); Software Testing · IIIT Bangalore (76%, top 5% of 7,073 candidates, Jul–Oct 2025); Distributed Systems · IIT Kanpur (84%, Jul–Sep 2026). Topics include emotion recognition, test design, consensus, replication and fault tolerance.</p></div></div>
+<div class="item"><div class="box"><div class="top"><h3>Languages &amp; interests</h3><span class="meta">Beyond code</span></div><p>Languages: English, Hindi, Kannada and German. Interests include building AR/VR scenarios, crocheting, skating, netball and swimming.</p></div></div>
 </div>
 </div></section>
 
@@ -256,7 +273,10 @@ footer span b{color:var(--c1)}
 <p>I’m available for website, mobile app and software projects, as well as internship roles. Share a brief overview of what you need and I’ll respond promptly.</p></div>
 <div class="clist">
 <a href="mailto:riyamore2120@gmail.com?subject=Project%20enquiry"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>Email</small><strong>riyamore2120@gmail.com</strong></span></a>
+<a href="mailto:riyamore.btech23@rvu.edu.in"><svg class="i" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><span><small>University email</small><strong>riyamore.btech23@rvu.edu.in</strong></span></a>
+<a href="tel:+919606810002"><svg class="i" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.4 19.4 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1 1 .4 2 .7 3a2 2 0 01-.5 2.1L8 10.1a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.5c1 .3 2 .6 3 .7a2 2 0 011.6 1.9z"/></svg><span><small>Phone</small><strong>+91 96068 10002</strong></span></a>
 <a href="https://github.com/Sipiya" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 00-1.3-3.2 4.2 4.2 0 00-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 00-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 00-.1 3.2A4.6 4.6 0 004 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg><span><small>GitHub</small><strong>github.com/Sipiya</strong></span></a>
+<a href="https://www.linkedin.com/in/riya-more-8289212a8/" target="_blank" rel="noopener"><svg class="i" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-4 0v7h-4v-7a6 6 0 016-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg><span><small>LinkedIn</small><strong>linkedin.com/in/riya-more-8289212a8</strong></span></a>
 </div>
 </div>
 </div></section>
